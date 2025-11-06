@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+reports/
+artifacts/
+*.png
+*.html
+.venv/
+.pytest_cache/

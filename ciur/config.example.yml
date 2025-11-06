@@ -1,0 +1,16 @@
+input_path: ./sample_data/demo_markets.csv
+date_col: date
+metric_col: metric
+control_cols:
+  - Ottawa
+  - QuebecCity
+pre_period:
+  - "2025-01-01"
+  - "2025-01-15"
+post_period:
+  - "2025-01-16"
+  - "2025-01-31"
+output_dir: artifacts
+report_dir: reports
+run_id: demo
+notes: "Sample configuration for CIUR demo run."
