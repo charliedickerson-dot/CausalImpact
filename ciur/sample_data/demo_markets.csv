@@ -1,0 +1,7 @@
+date,market,metric,delivered_impressions,spend
+2025-01-01,Montreal,120,1000,500
+2025-01-01,Ottawa,95,0,200
+2025-01-01,QuebecCity,85,0,180
+2025-01-02,Montreal,130,1100,520
+2025-01-02,Ottawa,100,0,190
+2025-01-02,QuebecCity,90,0,185
